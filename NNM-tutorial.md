@@ -16,6 +16,6 @@ train.shape = (num_of_images,32,32,3)
 
 ### Important Links:
 
-* IBM Bluemix Cloud Account URL: http://console.bluemix.com/
+* IBM Bluemix Cloud Account URL: http://console.bluemix.net/
 * IBM Watson Studio / Data Science Experience Account URL: http://datascience.ibm.com/
 
