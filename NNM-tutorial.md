@@ -1,13 +1,11 @@
-### Technopulse Slides (End to End tutorial)
+### Slides (End to End tutorial)
 
-Slides - [NNM_Slides](https://github.ibm.com/DARVIZ/darviz/wiki/uploads/NNM_Watson_Studio.pptx)
-
-Box - [More Resources](https://ibm.box.com/v/nnm-technopulse)
+Slides - [NNM_Slides](https://github.com/akset8/NNM_tutorial/raw/master/NNM_Watson_Studio_akshay.pptx)
 
 ### CIFAR-10 Datasets
 
-* Train pickle file (Python 3.x) - [cifar10_train_cl.pkl](https://github.ibm.com/DARVIZ/darviz/wiki/uploads/cifar10_train_cl.pkl)
-* Test pickle file (Python 3.x) - [cifar10_test_cl.pkl](https://github.ibm.com/DARVIZ/darviz/wiki/uploads/cifar10_test_cl.pkl)
+* Train pickle file (Python 3.x) - [cifar10_train_cl.pkl](https://github.com/akset8/NNM_tutorial/raw/master/Tutorial_Data/cifar10_train_cl_py3.pkl)
+* Test pickle file (Python 3.x) - [cifar10_test_cl.pkl](https://github.com/akset8/NNM_tutorial/raw/master/Tutorial_Data/cifar10_test_cl_py3.pkl)
 
 ```
 (train, test) = pickle.load(open("cifar10_train_cl.pkl", "rb"))
